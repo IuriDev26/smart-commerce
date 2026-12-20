@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SmartCommerce.Api/SmartCommerce.Api.csproj" />
+  <Project Path="SmartCommerce.Application/SmartCommerce.Application.csproj" />
+  <Project Path="SmartCommerce.Domain/SmartCommerce.Domain.csproj" />
+  <Project Path="SmartCommerce.Infrastructure/SmartCommerce.Infrastructure.csproj" />
+</Solution>
