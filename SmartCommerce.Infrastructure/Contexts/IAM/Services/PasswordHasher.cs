@@ -2,6 +2,7 @@ using System.Security.Cryptography;
 using Microsoft.Extensions.Options;
 using SmartCommerce.Domain.IAM.Errors;
 using SmartCommerce.Domain.IAM.Services;
+using SmartCommerce.Domain.Shared;
 using SmartCommerce.Domain.SharedContext;
 using SmartCommerce.Infrastructure.Contexts.IAM.Options;
 

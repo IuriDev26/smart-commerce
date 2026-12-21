@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Tests   /">
+    <Project Path="SmartCommerce.Domain.Tests/SmartCommerce.Domain.Tests.csproj" />
+  </Folder>
   <Project Path="SmartCommerce.Api/SmartCommerce.Api.csproj" />
   <Project Path="SmartCommerce.Application/SmartCommerce.Application.csproj" />
   <Project Path="SmartCommerce.Domain/SmartCommerce.Domain.csproj" />

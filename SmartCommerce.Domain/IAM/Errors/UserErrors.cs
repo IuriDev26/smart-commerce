@@ -1,8 +1,8 @@
-using SmartCommerce.Domain.SharedContext;
+using SmartCommerce.Domain.Shared;
 
 namespace SmartCommerce.Domain.IAM.Errors;
 
 public class UserErrors
 {
-    public static Error InvalidName() => Error.Validation("Nome de Usuário não pode ser vazio");
+    public static Error InvalidName => Error.Validation("Nome de Usuário não pode ser vazio");
 }

@@ -1,4 +1,4 @@
-namespace SmartCommerce.Domain.SharedContext;
+namespace SmartCommerce.Domain.Shared;
 
 public class Result
 {

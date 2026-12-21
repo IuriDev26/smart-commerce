@@ -1,7 +1,7 @@
 using System.Runtime.CompilerServices;
-using SmartCommerce.Domain.SharedContext.Enums;
+using SmartCommerce.Domain.Shared.Enums;
 
-namespace SmartCommerce.Domain.SharedContext;
+namespace SmartCommerce.Domain.Shared;
 
 public sealed record Error
 {

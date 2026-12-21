@@ -2,8 +2,8 @@ using System.Security.Cryptography;
 using System.Text.RegularExpressions;
 using SmartCommerce.Domain.IAM.Errors;
 using SmartCommerce.Domain.IAM.Services;
-using SmartCommerce.Domain.SharedContext;
-using SmartCommerce.Domain.SharedContext.ValueObjects;
+using SmartCommerce.Domain.Shared;
+using SmartCommerce.Domain.Shared.ValueObjects;
 
 namespace SmartCommerce.Domain.IAM.ValueObjects;
 

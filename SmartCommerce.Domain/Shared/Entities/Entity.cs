@@ -1,4 +1,4 @@
-namespace SmartCommerce.Domain.SharedContext.Entities;
+namespace SmartCommerce.Domain.Shared.Entities;
 
 public abstract class Entity
 {

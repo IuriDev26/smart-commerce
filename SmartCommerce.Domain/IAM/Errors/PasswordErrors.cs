@@ -1,4 +1,5 @@
-using SmartCommerce.Domain.SharedContext;
+using SmartCommerce.Domain.Shared;
+
 
 namespace SmartCommerce.Domain.IAM.Errors;
 

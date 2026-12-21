@@ -1,9 +1,9 @@
 using SmartCommerce.Domain.IAM.Enums;
 using SmartCommerce.Domain.IAM.Errors;
 using SmartCommerce.Domain.IAM.ValueObjects;
-using SmartCommerce.Domain.SharedContext;
-using SmartCommerce.Domain.SharedContext.Entities;
-using SmartCommerce.Domain.SharedContext.ValueObjects;
+using SmartCommerce.Domain.Shared;
+using SmartCommerce.Domain.Shared.Entities;
+using Email = SmartCommerce.Domain.Shared.ValueObjects.Email;
 
 namespace SmartCommerce.Domain.IAM.Entities;
 
@@ -27,7 +27,7 @@ public class User : Entity
     public static Result<User> Create(string name, Email email, Password password)
     {
         if (string.IsNullOrWhiteSpace(name))
-            return UserErrors.InvalidName();
+            return UserErrors.InvalidName;
         
         return new User(name, email, password);
     }

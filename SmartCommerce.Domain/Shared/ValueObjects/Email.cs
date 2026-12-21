@@ -1,7 +1,7 @@
 using System.Text.RegularExpressions;
 using SmartCommerce.Domain.IAM.Errors;
 
-namespace SmartCommerce.Domain.SharedContext.ValueObjects;
+namespace SmartCommerce.Domain.Shared.ValueObjects;
 
 public partial record Email : ValueObject
 {

@@ -1,4 +1,4 @@
-namespace SmartCommerce.Domain.SharedContext.Enums;
+namespace SmartCommerce.Domain.Shared.Enums;
 
 public enum ErrorType
 {
