@@ -7,17 +7,29 @@ public class Result
     public IReadOnlyList<Error> Errors { get; }
     public Error? FirstError => Errors.FirstOrDefault();
 
-    public Result(bool isSuccess, IEnumerable<Error> errors)
+    protected Result(bool isSuccess, IEnumerable<Error> errors)
     {
         IsSuccess = isSuccess;
         Errors = errors.ToList();
     }
+
+    public static Result Combine(params Result[] results)
+    {
+        Error[] errors = results
+            .Where(x => x.IsFailure)
+            .SelectMany(x => x.Errors).
+            ToArray();
+        
+        return errors.Length != 0 
+            ? Failure(errors) 
+            : Success();
+    }
     
     public static Result Success() => new Result(true, []);
-    public static Result Failure(params Error[] errors) => new Result(false, errors);
-    
-    public static Result<T> Success<T>(T data) => new(true, [], data);
-    public static Result<T> Failure<T>(params Error[] errors) => new(false, errors, default);
+    private static Result Failure(params Error[] errors) => new Result(false, errors);
+
+    protected static Result<T> Success<T>(T data) => new(true, [], data);
+    protected static Result<T> Failure<T>(params Error[] errors) => new(false, errors, default);
     
     public static implicit operator Result(Error error) => Failure(error);
     public static implicit operator Result(Error[] errors) => Failure(errors);
