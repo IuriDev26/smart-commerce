@@ -29,7 +29,8 @@ public class Result
     private static Result Failure(params Error[] errors) => new Result(false, errors);
 
     protected static Result<T> Success<T>(T data) => new(true, [], data);
-    protected static Result<T> Failure<T>(params Error[] errors) => new(false, errors, default);
+    public static Result<T> Failure<T>(params Error[] errors) => new(false, errors, default);
+    public static Result<T> Failure<T>(IEnumerable<Error> errors) => new(false, errors, default);
     
     public static implicit operator Result(Error error) => Failure(error);
     public static implicit operator Result(Error[] errors) => Failure(errors);
@@ -49,6 +50,7 @@ public class Result<T> : Result
     
     public static implicit operator Result<T>(T data) => Success(data);
     public static implicit operator Result<T>(Error[] errors) => Failure<T>(errors);
+    public static implicit operator Result<T>(List<Error> errors) => Failure<T>([..errors]);
     public static implicit operator Result<T>(Error error) => Failure<T>(error);
     
 }

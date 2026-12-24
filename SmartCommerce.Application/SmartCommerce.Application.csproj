@@ -10,4 +10,9 @@
     <ProjectReference Include="..\SmartCommerce.Domain\SmartCommerce.Domain.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="12.2.0" />
+    <PackageReference Include="Mediator.Abstractions" Version="3.0.2" />
+  </ItemGroup>
+
 </Project>
