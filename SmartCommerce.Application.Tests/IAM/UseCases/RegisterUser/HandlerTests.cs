@@ -116,7 +116,7 @@ public class HandlerTests
         var error = Assert.Single(response.Errors);
         var count = userRepository.Users.Count(u => u.Email == user.Email);
         
-        Assert.Equal(RegisterUserErrors.EmailAlreadyRegistered, error);
+        Assert.Equal(Errors.EmailAlreadyRegistered, error);
         Assert.Equal(1, count);
         Assert.False(unitOfWork.WasCommitted);
     }

@@ -29,7 +29,7 @@ public class Handler(IPasswordHasher hasher, IUserRepository repository, IUnitOf
         var user = userResult.Data;
 
         if (await repository.ExistsByEmailAsync(user.Email))
-            return RegisterUserErrors.EmailAlreadyRegistered;
+            return Errors.EmailAlreadyRegistered;
 
         await repository.AddAsync(user);
         await unitOfWork.CommitAsync();
