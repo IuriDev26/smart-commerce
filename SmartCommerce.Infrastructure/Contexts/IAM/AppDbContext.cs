@@ -4,7 +4,7 @@ using Microsoft.EntityFrameworkCore.Metadata;
 using SmartCommerce.Domain.IAM.Entities;
 using SmartCommerce.Domain.Shared.Entities;
 
-namespace SmartCommerce.Infrastructure.DataAccess;
+namespace SmartCommerce.Infrastructure.Contexts.IAM;
 
 public class AppDbContext : DbContext
 {

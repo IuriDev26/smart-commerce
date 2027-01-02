@@ -2,7 +2,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 using SmartCommerce.Domain.IAM.Entities;
 using SmartCommerce.Domain.IAM.Enums;
-using SmartCommerce.Infrastructure.DataAccess.Converters;
+using SmartCommerce.Infrastructure.Contexts.IAM.Converters;
 
 namespace SmartCommerce.Infrastructure.Contexts.IAM.Mappings;
 

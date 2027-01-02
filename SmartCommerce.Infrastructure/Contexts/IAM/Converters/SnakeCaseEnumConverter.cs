@@ -1,7 +1,7 @@
 using System.Text;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 
-namespace SmartCommerce.Infrastructure.DataAccess.Converters;
+namespace SmartCommerce.Infrastructure.Contexts.IAM.Converters;
 
 public sealed class SnakeCaseEnumConverter<TEnum>() : ValueConverter<TEnum, string>(
     v => ToSnakeCase(v.ToString()),
