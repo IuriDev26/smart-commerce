@@ -6,9 +6,9 @@ using SmartCommerce.Domain.Shared.Entities;
 
 namespace SmartCommerce.Infrastructure.Contexts.IAM;
 
-public class AppDbContext : DbContext
+public class IamDbContext : DbContext
 {
-    public AppDbContext(DbContextOptions<AppDbContext> options) : base(options)
+    public IamDbContext(DbContextOptions<IamDbContext> options) : base(options)
     {
     }
     
@@ -19,7 +19,7 @@ public class AppDbContext : DbContext
     {
         base.OnModelCreating(modelBuilder);
         
-        modelBuilder.ApplyConfigurationsFromAssembly(typeof(AppDbContext).Assembly);
+        modelBuilder.ApplyConfigurationsFromAssembly(typeof(IamDbContext).Assembly);
 
         foreach (IMutableEntityType entityType in modelBuilder.Model.GetEntityTypes())
         {
