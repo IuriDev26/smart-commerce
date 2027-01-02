@@ -12,7 +12,7 @@ public partial record Email : ValueObject
     public override string ToString() => Address;
     public static implicit operator string(Email email) => email.ToString();
 
-    public Email(string address)
+    private Email(string address)
     {
         Address = address;
     }

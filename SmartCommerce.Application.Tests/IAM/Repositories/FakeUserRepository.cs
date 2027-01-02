@@ -21,4 +21,9 @@ public class FakeUserRepository : IUserRepository
         _users.Add(user);
         return Task.CompletedTask;
     }
+
+    public Task<User?> GetByEmailAsync(string email)
+    {
+        throw new NotImplementedException();
+    }
 }
